@@ -1,0 +1,150 @@
+name: anju M
+age : 21
+email: an****@gmail.com
+phone: *********3210
+aadhaar: **** **** 7323
+name: Rahul manoj
+age : 22
+email: ra*****@gmail.com
+phone: *********6789
+aadhaar: **** **** 1234
+name: Anjali Shyamkumar
+age : 19
+email: an******@gmail.com
+phone: *********6655
+aadhaar: **** **** 3456
+name: Rohit Kumar
+age : 25
+email: ro*****@gmail.com
+phone: *********5432
+aadhaar: **** **** 4567
+name: Sneha G
+age : 20
+email: sn*****@gmail.com
+phone: *********4321
+aadhaar: **** **** 5678
+name: Don jose
+age : 23
+email: do***@gmail.com
+phone: *********8765
+aadhaar: **** **** 6789
+name: Priya tomy
+age : 18
+email: pr*****@gmail.com
+phone: *********3674
+aadhaar: **** **** 8901
+name: Arjun Nair
+age : 24
+email: ar*****@gmail.com
+phone: *********3987
+aadhaar: **** **** 9012
+name: Meera Krishnan
+age : 22
+email: me*****@gmail.com
+phone: *********3098
+aadhaar: **** **** 8123
+name: Varun kumar
+age : 21
+email: va*****@gmail.com
+phone: *********7456
+aadhaar: **** **** 1234
+name: Aditi Ramesh
+age : 25
+email: ad*****@gmail.com
+phone: *********5621
+aadhaar: **** **** 2345
+name: Mohit M
+age : 19
+email: mo*****@gmail.com
+phone: *********7543
+aadhaar: **** **** 3456
+name: Kavya Menon
+age : 20
+email: ka*****@gmail.com
+phone: *********8098
+aadhaar: **** **** 4567
+name: Soorya krishna
+age : 24
+email: so******@gmail.com
+phone: *********7432
+aadhaar: **** **** 5678
+name: Neha mohan
+age : 22
+email: ne****@gmail.com
+phone: *********6123
+aadhaar: **** **** 2345
+name: Amal M S
+age : 23
+email: am****@gmail.com
+phone: *********4987
+aadhaar: **** **** 3456
+name: Divya Das
+age : 18
+email: di********@gmail.com
+phone: *********9543
+aadhaar: **** **** 4567
+name: Nikhil shaju
+age : 25
+email: ni******@gmail.com
+phone: *********5123
+aadhaar: **** **** 5678
+name: Pooja sudeesh
+age : 21
+email: po*****@gmail.com
+phone: *********3678
+aadhaar: **** **** 6789
+name: Amith krishna
+age : 19
+email: am*****@gmail.com
+phone: *********2987
+aadhaar: **** **** 7890
+name: Tanya Roy
+age : 23
+email: ta*****@gmail.com
+phone: *********3987
+aadhaar: **** **** 8901
+name: Harish krishnankutty
+age : 20
+email: ha******@gmail.com
+phone: *********0765
+aadhaar: **** **** 9012
+name: Ishita M nair
+age : 24
+email: is******@gmail.com
+phone: *********2987
+aadhaar: **** **** 9123
+name: Siddharth kumar
+age : 22
+email: si*********@gmail.com
+phone: *********4432
+aadhaar: **** **** 9234
+name: Shreya mohan
+age : 21
+email: sh******@gmail.com
+phone: *********7321
+aadhaar: **** **** 9345
+name: Adarsh Pillai
+age : 18
+email: ad******@gmail.com
+phone: *********6987
+aadhaar: **** **** 9456
+name: Kritika prasad
+age : 25
+email: kr*******@gmail.com
+phone: *********6789
+aadhaar: **** **** 9567
+name: Rohan Das
+age : 19
+email: ro*****@gmail.com
+phone: *********1234
+aadhaar: **** **** 9678
+name: kiara manoj
+age : 23
+email: ki*****@gmail.com
+phone: *********5678
+aadhaar: **** **** 9789
+name: Yadhu krishnan
+age : 20
+email: ya*****@gmail.com
+phone: *********6654
+aadhaar: **** **** 9890
